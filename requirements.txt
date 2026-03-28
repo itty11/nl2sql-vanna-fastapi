@@ -1,0 +1,19 @@
+# Core NL2SQL dependencies
+vanna[gemini,sqlite]>=2.0.0   # Change to vanna[sqlite] if using Groq/Ollama
+
+# API framework
+fastapi
+uvicorn[standard]
+
+# Data & visualisation
+plotly
+pandas
+
+# Utilities
+python-dotenv
+
+# --- LLM Provider (uncomment the one you chose) ---
+
+# Google Gemini (recommended – free via AI Studio)
+google-genai
+
